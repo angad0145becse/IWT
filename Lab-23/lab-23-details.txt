@@ -1,0 +1,17 @@
+Lab 23 Details
+Prepared by Angad Singh Sidhu (Roll No. 2610990145) | B.E. CSE (1st Year)
+
+Objective:
+Maintain a deployed department webpage by updating content, checking links, validating HTML and CSS, and reviewing accessibility and responsiveness.
+
+Included Files:
+- initial-drafts/lab-23-draft.html: Pre-maintenance baseline containing stale 2025-2026 dates, broken links, and fixed `900px` body width.
+- lab-23.html: Maintained, accessible, and responsive department updates page.
+- lab-23-maintenance.md: Maintenance log summarizing content, link, validation, contrast, and responsive fixes.
+- campus.jpg: Local campus entrance photo (`693x442`) placed inside `<figure>` with `alt` text and `loading="lazy"`.
+
+Summary of Implementation:
+Built as "Department Updates & Resources | Chitkara University", lab-23.html brings `initial-drafts/lab-23-draft.html` up to date for the `2026-2027` session and updates the footer stamp to `December 2026`. It repairs broken navigation links to point to valid relative pages (`../Lab-22/lab-22.html`, `../Lab-08/lab-08.html`, `../Lab-10/lab-10.html`), adds viewport and description meta tags, closes an unclosed `<li>` tag, and wraps `campus.jpg` in `<figure>` and `<figcaption>`. Accessibility and responsiveness are restored through a `.skip-link`, `3px solid #d97706` `:focus-visible` outlines, high-contrast `#ffffff` underlined nav links, `flex-wrap: wrap`, and `width: min(92%, 860px)` on `<main>`.
+
+Testing Note:
+Compared `initial-drafts/lab-23-draft.html` with `lab-23.html` across desktop and mobile viewports, confirming valid HTML structure, readable link contrast, keyboard focus rings, and working cross-lab navigation links.

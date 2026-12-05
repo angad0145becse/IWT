@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Clubs &amp; Announcements</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+      line-height: 1.6;
+      max-width: 720px;
+      margin: 2rem auto;
+      padding: 0 1.25rem;
+      color: #1e293b;
+    }
+
+    .nav-links a {
+      color: #17365d;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 0.25rem 0.5rem;
+      border-radius: 4px;
+    }
+
+    .nav-links a:hover {
+      background-color: #e0f2fe;
+      color: #0369a1;
+    }
+
+    .nav-links a:focus-visible {
+      outline: 2px solid #d97706;
+      outline-offset: 2px;
+    }
+
+    .nav-links a:active {
+      background-color: #bae6fd;
+    }
+
+    .club-list {
+      padding-left: 1.25rem;
+    }
+
+    .club-list li {
+      padding: 0.45rem 0.65rem;
+      border-radius: 6px;
+    }
+
+    .club-list li:first-child {
+      font-weight: 700;
+      color: #17365d;
+    }
+
+    .club-list li:nth-child(even) {
+      background-color: #f1f5f9;
+    }
+
+    .announcement-card {
+      margin-top: 1.5rem;
+      padding: 1.25rem;
+      background-color: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+    }
+
+    .announcement-card::before {
+      content: "FEATURED EVENT";
+      display: inline-block;
+      margin-bottom: 0.5rem;
+      padding: 0.2rem 0.55rem;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      background-color: #fef3c7;
+      color: #92400e;
+      border-radius: 4px;
+    }
+
+    .announcement-card::after {
+      content: " (Registration Open)";
+      font-weight: 600;
+      color: #15803d;
+    }
+
+    a[target="_blank"]::after {
+      content: " \2197";
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+  <h1>Campus Clubs &amp; Announcements</h1>
+
+  <p class="nav-links">
+    <a href="#clubs">Clubs</a> |
+    <a href="#featured">Featured Event</a> |
+    <a href="https://developer.mozilla.org/" target="_blank" rel="noopener noreferrer">MDN Docs</a>
+  </p>
+
+  <ul id="clubs" class="club-list">
+    <li>Web Development Society</li>
+    <li>Robotics &amp; Automation Club</li>
+    <li>UI/UX Design Guild</li>
+    <li>Open Source Community</li>
+  </ul>
+
+  <div id="featured" class="announcement-card">
+    <br>Annual Frontend Design &amp; Accessibility Showcase
+  </div>
+</body>
+</html>

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chitkara College Information Portal</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+      line-height: 1.6;
+      background-color: #f5f7fa;
+      color: #1e293b;
+    }
+
+    header {
+      background-color: #17365d;
+      color: #ffffff;
+      padding: 1.25rem 1.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 1.4rem;
+    }
+
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      gap: 1.25rem;
+    }
+
+    nav a {
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    nav a:hover,
+    nav a:focus-visible {
+      text-decoration: underline;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 2rem auto;
+      padding: 0 1.25rem;
+    }
+
+    .card {
+      background-color: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .btn-link {
+      display: inline-block;
+      padding: 0.6rem 1.1rem;
+      background-color: #075b9a;
+      color: #ffffff;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: 600;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.25rem;
+      color: #475569;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Chitkara College Information Portal</h1>
+    <nav aria-label="Primary Navigation">
+      <ul>
+        <li><a href="#admissions">Admissions</a></li>
+        <li><a href="#departments">Departments</a></li>
+        <li><a href="#official-link">Official Portal</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="admissions" class="card">
+      <h2>Admissions &amp; Academic Overview</h2>
+      <p>Applications for undergraduate engineering programs are open for the 2026-2027 academic session.</p>
+    </section>
+
+    <section id="departments" class="card">
+      <h2>Engineering Departments</h2>
+      <p>Computer Science &amp; Engineering, Electronics &amp; Communication, and Mechanical Engineering.</p>
+    </section>
+
+    <section id="official-link" class="card">
+      <h2>University Website</h2>
+      <p>
+        <a class="btn-link" href="https://www.chitkara.edu.in/" target="_blank" rel="noopener noreferrer">
+          Visit Chitkara University Website
+        </a>
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Chitkara University, Punjab</p>
+  </footer>
+</body>
+</html>

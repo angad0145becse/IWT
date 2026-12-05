@@ -1,0 +1,16 @@
+Lab 13 Details
+Prepared by Angad Singh Sidhu (Roll No. 2610990145) | B.E. CSE (1st Year)
+
+Objective:
+Design a product and workshop card layout using margins, padding, borders, backgrounds, dimensions, and box sizing.
+
+Included Files:
+- lab-13.html: Two-card product and workshop layout built with CSS box model properties.
+- product.jpg: Local image of the Hardcover Ruled Notebook used in the first card.
+- workshop.jpg: Local coding workshop image used in the featured second card.
+
+Summary of Implementation:
+Titled "Campus Kits & Services", lab-13.html applies a global `*, *::before, *::after { box-sizing: border-box; }` reset over a light blue linear-gradient body background. Inside `.card-row`, two inline-block `.product-card` articles (`300px` wide by `410px` tall) demonstrate `12px` margins, `20px` internal padding, `2px` solid borders with `14px` rounded corners, and a `.featured` highlight variant. Each card displays a cropped local photo (`product.jpg` or `workshop.jpg` at `150px` height with `object-fit: cover`), product title, description, Rupee price tag, and full-width button.
+
+Testing Note:
+Inspected box dimensions in browser DevTools to verify that `box-sizing: border-box` keeps padding and borders inside the `300px` card width and that both cards align side by side on desktop screens.

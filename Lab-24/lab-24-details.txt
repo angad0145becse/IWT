@@ -1,0 +1,18 @@
+Lab 24 Details
+Prepared by Angad Singh Sidhu (Roll No. 2610990145) | B.E. CSE (1st Year)
+
+Objective:
+Develop a responsive student portal integrating HTML5, CSS3, Bootstrap, accessibility, testing, and deployment techniques.
+
+Included Files:
+- lab-24.html: Capstone Campus Connect student portal integrating semantic HTML5, custom CSS3, Bootstrap 5.3.3, accessibility, and interactive form feedback.
+- lab-24-overview.md: Capstone walkthrough covering architecture, accessibility features, DevTools verification, and GitHub Pages packaging.
+- campus.jpg: Lazy-loaded campus entrance photo (`693x442`) in the `#events` section.
+- event-fest.webp: Lazy-loaded Rangrezz festival image (`1024x346`) in the `#events` section.
+- favicon.png: Local PNG site icon linked in `<head>`.
+
+Summary of Implementation:
+Titled "Campus Connect | Chitkara University Student Portal", lab-24.html combines SEO metadata and `favicon.png` with custom CSS variables (`--brand-dark`, `--brand-mid`, `--surface-bg`), a `visually-hidden-focusable` skip link, `:focus-visible` outlines, and `@media (prefers-reduced-motion: reduce)` alongside Bootstrap `5.3.3` components. The page includes a sticky collapsible `navbar-expand-lg` menu, a gradient `.hero` header using `.badge-featured::before`, a three-column `.resource-card` grid (`col-12 col-md-4`), a `.table-responsive` unit status table, and a two-column `#events` media grid displaying `campus.jpg` and `event-fest.webp`. Under `#feedback`, `#feedbackForm` enforces HTML5 constraints (`required`, `minlength`, `type="email"`) and updates `#status` (`role="status"`, `aria-live="polite"`) via inline JavaScript.
+
+Testing Note:
+Checked desktop and mobile breakpoints, collapsible navbar toggle, keyboard tab focus visibility, form validation, and DevTools Network loading of `favicon.png`, `campus.jpg`, `event-fest.webp`, and Bootstrap CDN assets.

@@ -1,0 +1,15 @@
+Lab 10 Details
+Prepared by Angad Singh Sidhu (Roll No. 2610990145) | B.E. CSE (1st Year)
+
+Objective:
+Improve a student portal using semantic HTML, meaningful labels, alternative text, accessible form controls, and keyboard-friendly navigation.
+
+Included Files:
+- lab-10.html: Accessible student support portal with skip navigation, ARIA attributes, and keyboard focus styles.
+- campus.jpg: Local campus entrance image displayed inside `<figure>` with descriptive `alt` text.
+
+Summary of Implementation:
+Built as "Student Support Portal | Chitkara University", lab-10.html adds a `.skip-link` to `#main-content` (`tabindex="-1"`), high-contrast `:focus-visible` outlines (`3px solid #d97706`), and `aria-labelledby` attributes on `<section>` landmarks. It renders `campus.jpg` (`693x442`) with descriptive `alt` text and `<figcaption>`, binds every input to an explicit `<label for="...">` with `aria-describedby` hints (`#email-hint`, `#issue-hint`) and `autocomplete="email"`, and groups contact preference radio buttons inside `<fieldset>` and `<legend>`. Submitting `#accessible-form` updates `#live-status` (`role="status"`, `aria-live="polite"`).
+
+Testing Note:
+Stepped through the entire page using keyboard `Tab` navigation to confirm skip-link visibility, clear focus outlines on every control, and live-region confirmation text on form submission.

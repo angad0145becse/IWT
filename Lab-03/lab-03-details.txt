@@ -1,0 +1,14 @@
+Lab 03 Details
+Prepared by Angad Singh Sidhu (Roll No. 2610990145) | B.E. CSE (1st Year)
+
+Objective:
+Build a department webpage using semantic HTML5 elements such as header, navigation, sections, articles, and footer.
+
+Included Files:
+- lab-03.html: Semantic HTML5 webpage for the Department of Computer Science & Engineering.
+
+Summary of Implementation:
+The page ("Department of Computer Science & Engineering") organizes departmental information using HTML5 landmark elements: `<header>`, `<nav aria-label="Department Navigation">`, `<main>`, `<aside>`, and `<footer>`. Inside `<main>`, two `<section>` blocks (`#overview` and `#academics`) group `<article>` entries for vision, computing laboratories, and the B.E. CSE program. An `<aside id="announcements">` links out to the Chitkara University Portal, while the navigation list provides internal anchor links to `#overview`, `#academics`, `#announcements`, and `#contact`.
+
+Testing Note:
+Rendered lab-03.html in Chrome and verified that all semantic sections appear in logical document order and each navigation link scrolls to its target section ID.

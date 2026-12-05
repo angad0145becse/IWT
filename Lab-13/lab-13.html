@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Kits &amp; Services</title>
+  <style>
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 2rem;
+      font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+      background: linear-gradient(135deg, #eef2f7 0%, #dde6f2 100%);
+      color: #1e293b;
+    }
+
+    h1 {
+      text-align: center;
+      color: #17365d;
+      margin-bottom: 2rem;
+    }
+
+    .card-row {
+      max-width: 720px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .product-card {
+      display: inline-block;
+      vertical-align: top;
+      width: 300px;
+      height: 410px;
+      margin: 12px;
+      padding: 20px;
+      border: 2px solid #cbd5e1;
+      border-radius: 14px;
+      background-color: #ffffff;
+      text-align: left;
+    }
+
+    .product-card.featured {
+      border-color: #17365d;
+      background-color: #f8fbff;
+    }
+
+    .product-card img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 8px;
+      border: 1px solid #e2e8f0;
+      margin-bottom: 14px;
+    }
+
+    .product-card h2 {
+      margin: 0 0 8px;
+      font-size: 1.2rem;
+      color: #17365d;
+    }
+
+    .product-card p {
+      margin: 0 0 14px;
+      font-size: 0.95rem;
+      color: #475569;
+    }
+
+    .price-tag {
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: #15803d;
+      margin-bottom: 14px;
+    }
+
+    .btn {
+      display: inline-block;
+      width: 100%;
+      padding: 10px 16px;
+      border: none;
+      border-radius: 8px;
+      background-color: #17365d;
+      color: #ffffff;
+      font: inherit;
+      font-weight: 600;
+      text-align: center;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <h1>Campus Kits &amp; Workshops</h1>
+
+  <div class="card-row">
+    <article class="product-card">
+      <img src="product.jpg" alt="Red hardcover ruled notebook with ribbon bookmark">
+      <h2>Hardcover Ruled Notebook</h2>
+      <p>Durable red hardcover ruled notebook with ribbon bookmark and elastic closure.</p>
+      <div class="price-tag">&#8377;299</div>
+      <button type="button" class="btn">Select Item</button>
+    </article>
+
+    <article class="product-card featured">
+      <img src="workshop.jpg" alt="Students collaborating at computer workstations in a coding workshop">
+      <h2>Web Dev Bootcamp</h2>
+      <p>Weekend hands-on mentoring on HTML5, CSS3, Git, and web hosting.</p>
+      <div class="price-tag">&#8377;799</div>
+      <button type="button" class="btn">Enroll Now</button>
+    </article>
+  </div>
+</body>
+</html>

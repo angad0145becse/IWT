@@ -1,0 +1,14 @@
+Lab 04 Details
+Prepared by Angad Singh Sidhu (Roll No. 2610990145) | B.E. CSE (1st Year)
+
+Objective:
+Develop a course information webpage using lists, tables, hyperlinks, and navigation links.
+
+Included Files:
+- lab-04.html: Course information webpage for Introduction to Web Technologies (26CSE0106).
+
+Summary of Implementation:
+Titled "Course Information | Introduction to Web Technologies", this page presents syllabus structure, learning order, and schedule data inside semantic `<header>`, `<nav>`, `<main>`, and `<footer>` blocks. It uses nested unordered lists (`<ul>`) in `#syllabus`, a four-step ordered list (`<ol>`) in `#roadmap`, and a `<table>` with `<caption>`, `<thead>`, `<tbody>`, and `scope="col"` column headers covering Modules 1 through 3 in `#schedule`. Section `#references` links to MDN HTML and CSS documentation, paired with a "Back to top" anchor link to `#syllabus` in the footer.
+
+Testing Note:
+Checked lab-04.html in the browser to confirm nested bullet indentation, three-column table alignment, and functioning internal and external hyperlinks.

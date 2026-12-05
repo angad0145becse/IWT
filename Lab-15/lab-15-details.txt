@@ -1,0 +1,14 @@
+Lab 15 Details
+Prepared by Angad Singh Sidhu (Roll No. 2610990145) | B.E. CSE (1st Year)
+
+Objective:
+Create a responsive campus news page using relative units, breakpoints, and media queries for different screen sizes.
+
+Included Files:
+- lab-15.html: Responsive Campus Chronicle news layout with fluid sizing and media-query breakpoints.
+
+Summary of Implementation:
+Built as "Campus Chronicle | Chitkara University News", lab-15.html uses relative units (`100%` root font size, `rem`, `em`, `vh`, `vw`) and `clamp(1.6rem, 3.5vw, 2.6rem)` for fluid hero typography inside `.hero-header`. The `.layout` container pairs a `2fr 1fr` CSS Grid (`.articles-grid` with a full-span `.lead-story` and two secondary story cards alongside an `<aside>` bulletin board). Two breakpoints adjust the page for smaller viewports: `@media (max-width: 900px)` stacks `.layout` into one column, and `@media (max-width: 600px)` centers the header and collapses `.articles-grid` to a single column with tighter padding.
+
+Testing Note:
+Tested across desktop, `900px`, and `600px` viewports in Chrome DevTools Device Mode to confirm grid stacking, fluid heading scaling, and zero horizontal overflow.

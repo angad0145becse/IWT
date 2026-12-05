@@ -1,0 +1,14 @@
+Lab 07 Details
+Prepared by Angad Singh Sidhu (Roll No. 2610990145) | B.E. CSE (1st Year)
+
+Objective:
+Enhance a student registration form with HTML5 validation attributes such as required, pattern, minlength, maxlength, and email.
+
+Included Files:
+- lab-07.html: Student registration form enforcing native HTML5 input constraints.
+
+Summary of Implementation:
+This page ("Student Registration | Form Validation") applies client-side HTML5 constraint attributes directly on form inputs without custom JavaScript. It enforces `required`, `minlength`, `maxlength`, `pattern`, and descriptive `title` messages on Full Name (`[A-Za-z .'-]{3,50}`), 10-digit Roll Number (`[0-9]{10}`), 10-digit Mobile `type="tel"`, and 6-digit PIN Code (`[1-9][0-9]{5}`). It also uses `type="email"`, `type="number"` (`min="16"`, `max="65"`, `step="1"`), optional `type="url"`, and `type="date"` (`min="2026-01-01"`, `max="2027-12-31"`).
+
+Testing Note:
+Verified browser validation popups by submitting empty, short, and pattern-mismatched values before testing a complete valid submission.

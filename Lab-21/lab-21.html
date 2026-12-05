@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chitkara University Events &amp; Campus</title>
+  <link rel="preload" as="image" href="campus.jpg" type="image/jpeg">
+  <style>
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+      line-height: 1.6;
+      background-color: #f8fafc;
+      color: #1e293b;
+    }
+
+    header {
+      background-color: #17365d;
+      color: #ffffff;
+      padding: 1.5rem;
+      text-align: center;
+    }
+
+    main {
+      width: min(92%, 960px);
+      margin: 1.75rem auto;
+    }
+
+    .media-card {
+      background-color: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+      padding: 1.25rem;
+      margin-bottom: 1.5rem;
+    }
+
+    img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+      background-color: #e2e8f0;
+    }
+
+    video {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+      aspect-ratio: 16 / 9;
+      background-color: #e2e8f0;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.4rem;
+      }
+      .media-card {
+        padding: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Chitkara University Campus &amp; Events</h1>
+    <p>Highlights from Annual Cultural &amp; Technical Festivals</p>
+  </header>
+
+  <main>
+    <section class="media-card">
+      <h2>Punjab Campus Entrance</h2>
+      <picture>
+        <source srcset="campus-small.jpg" media="(max-width: 600px)" type="image/jpeg">
+        <source srcset="campus.jpg" media="(min-width: 601px)" type="image/jpeg">
+        <img
+          src="campus.jpg"
+          alt="Chitkara University Punjab campus entrance and academic buildings"
+          width="693"
+          height="442"
+          fetchpriority="high"
+        >
+      </picture>
+      <p><small>Chitkara University, Punjab Campus entrance view.</small></p>
+    </section>
+
+    <section class="media-card">
+      <h2>Rangrezz Cultural Festival</h2>
+      <img
+        src="event-fest.webp"
+        alt="Chitkara University Rangrezz 25 cultural and theatre festival collage"
+        width="1024"
+        height="346"
+        loading="lazy"
+        decoding="async"
+      >
+    </section>
+
+    <section class="media-card">
+      <h2>Event Video Coverage</h2>
+      <video controls width="800" height="450" poster="campus.jpg" preload="metadata" playsinline>
+        <source src="highlights.webm" type="video/webm">
+        <source src="highlights.mp4" type="video/mp4">
+        Your browser does not support HTML5 video playback.
+      </video>
+      <p><small>Watch fest &amp; campus videos on YouTube: <a href="https://www.youtube.com/watch?v=Wh2gRFJYNq0" target="_blank" rel="noopener noreferrer">Chitkara University Fest Video</a> | <a href="https://www.youtube.com/watch?v=LFGi29iJusg" target="_blank" rel="noopener noreferrer">Chitkara University Virtual Tour</a>.</small></p>
+    </section>
+  </main>
+</body>
+</html>

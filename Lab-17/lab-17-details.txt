@@ -1,0 +1,15 @@
+Lab 17 Details
+Prepared by Angad Singh Sidhu (Roll No. 2610990145) | B.E. CSE (1st Year)
+
+Objective:
+Develop a campus events showcase using CSS transforms, transitions, and keyframe animations.
+
+Included Files:
+- lab-17.html: Animated Chitkara University Cultural & Tech Events page using CSS transforms, transitions, and keyframes.
+- event-fest.webp: Local Rangrezz festival collage image inside `.motion-card`.
+
+Summary of Implementation:
+The page presents the heading "Chitkara University Cultural & Tech Events" and centers an interactive `.motion-card` alongside a registration button and live status badge. Hovering over `.motion-card` triggers CSS `transition` and `transform` rules (`translateY(-8px) scale(1.02)` on the card and `scale(1.04) rotate(1deg)` on `event-fest.webp`), while `.action-btn` animates background color, hover lift, and active press scale. A `@keyframes pulseRing` animation (`1.4s ease-in-out infinite`) pulses `.pulse-dot`, and a `@media (prefers-reduced-motion: reduce)` rule disables transitions and animations when reduced motion is requested.
+
+Testing Note:
+Tested card and button hover/active transitions, continuous keyframe pulsing on `.pulse-dot`, and the `prefers-reduced-motion` media query in Chrome DevTools.

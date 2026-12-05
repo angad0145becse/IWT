@@ -1,0 +1,14 @@
+Lab 16 Details
+Prepared by Angad Singh Sidhu (Roll No. 2610990145) | B.E. CSE (1st Year)
+
+Objective:
+Develop a webpage using CSS pseudo-classes and pseudo-elements for interactive and decorative content.
+
+Included Files:
+- lab-16.html: Campus clubs and announcements page styled with CSS pseudo-classes and pseudo-elements.
+
+Summary of Implementation:
+This page ("Campus Clubs & Announcements") applies interactive pseudo-classes (`:hover`, `:focus-visible`, `:active`) on `.nav-links a` and structural pseudo-classes (`:first-child`, `:nth-child(even)`) on `.club-list li` to alternate row shading and bold the first club entry. For decorative generated content, `.announcement-card::before` inserts a styled `"FEATURED EVENT"` badge and `.announcement-card::after` appends `" (Registration Open)"`. An attribute selector combined with a pseudo-element (`a[target="_blank"]::after`) adds an outbound arrow glyph after external links such as MDN Docs.
+
+Testing Note:
+Verified mouse hover, active click states, keyboard `:focus-visible` outlines, striped list styling, and generated `::before`/`::after` text in the browser.

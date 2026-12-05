@@ -1,0 +1,14 @@
+Lab 12 Details
+Prepared by Angad Singh Sidhu (Roll No. 2610990145) | B.E. CSE (1st Year)
+
+Objective:
+Create a student profile webpage demonstrating element, class, ID, attribute, and combined CSS selectors.
+
+Included Files:
+- lab-12.html: Student profile card styled with element, class, ID, combinator, and attribute CSS selectors.
+
+Summary of Implementation:
+This page ("Student Profile | Angad Singh Sidhu") displays a `.profile-card` container styled entirely through internal CSS selector examples. It includes element selectors (`body`, `p`), class selectors (`.profile-card`, `.status-text`), an ID selector (`#student-heading`), a direct child combinator (`.profile-card > header`), a compound class selector (`.profile-card p.highlight`), an adjacent sibling combinator (`h2 + p`), and attribute selectors (`input[type="email"]`, `a[target="_blank"]`). The content presents Angad Singh Sidhu's roll number, academic profile, email field, and external GitHub link.
+
+Testing Note:
+Inspected computed styles in browser DevTools to verify CSS specificity order, confirming `.profile-card p.highlight` overrides `p` and `.status-text` while attribute rules style the email input and external link.

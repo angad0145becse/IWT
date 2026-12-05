@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Cafeteria Menu</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 2rem 1.25rem;
+      font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+      background-color: #f8fafc;
+      color: #1e293b;
+    }
+
+    .page-header {
+      max-width: 1040px;
+      margin: 0 auto 2rem;
+      display: flex;
+      flex-direction: row;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      border-bottom: 2px solid #e2e8f0;
+      padding-bottom: 1rem;
+    }
+
+    .page-header h1 {
+      margin: 0;
+      color: #17365d;
+    }
+
+    .menu-grid {
+      max-width: 1040px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: row;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: stretch;
+      gap: 20px;
+    }
+
+    .menu-card {
+      flex: 1 1 260px;
+      max-width: 320px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 1.25rem;
+      background-color: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 12px;
+    }
+
+    .menu-card h2 {
+      margin: 0 0 0.5rem;
+      font-size: 1.2rem;
+      color: #17365d;
+    }
+
+    .menu-card p {
+      margin: 0 0 1rem;
+      color: #475569;
+    }
+
+    .card-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 0.75rem;
+      border-top: 1px solid #f1f5f9;
+    }
+
+    .price {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: #15803d;
+    }
+
+    .badge {
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 0.25rem 0.6rem;
+      border-radius: 999px;
+      background-color: #e0f2fe;
+      color: #0369a1;
+    }
+  </style>
+</head>
+<body>
+  <header class="page-header">
+    <h1>Campus Cafeteria Menu</h1>
+    <span>Freshly Prepared Daily &bull; Square One Food Court</span>
+  </header>
+
+  <main class="menu-grid">
+    <article class="menu-card">
+      <div>
+        <h2>Grilled Veg Sandwich</h2>
+        <p>Multigrain bread layered with bell peppers, cucumber, mint chutney, and cheese.</p>
+      </div>
+      <div class="card-footer">
+        <span class="price">&#8377;90</span>
+        <span class="badge">Veg</span>
+      </div>
+    </article>
+
+    <article class="menu-card">
+      <div>
+        <h2>Masala Dosa</h2>
+        <p>Crisp fermented rice-lentil crepe stuffed with spiced potatoes, sambar, and coconut chutney.</p>
+      </div>
+      <div class="card-footer">
+        <span class="price">&#8377;110</span>
+        <span class="badge">Popular</span>
+      </div>
+    </article>
+
+    <article class="menu-card">
+      <div>
+        <h2>Seasonal Fruit Bowl</h2>
+        <p>Chilled papaya, watermelon, apple, and pomegranate topped with roasted seeds.</p>
+      </div>
+      <div class="card-footer">
+        <span class="price">&#8377;75</span>
+        <span class="badge">Healthy</span>
+      </div>
+    </article>
+
+    <article class="menu-card">
+      <div>
+        <h2>Cold Coffee</h2>
+        <p>Chilled espresso blended with milk and a light cocoa dusting.</p>
+      </div>
+      <div class="card-footer">
+        <span class="price">&#8377;85</span>
+        <span class="badge">Beverage</span>
+      </div>
+    </article>
+  </main>
+</body>
+</html>

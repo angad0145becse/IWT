@@ -1,0 +1,14 @@
+Lab 01 Details
+Prepared by Angad Singh Sidhu (Roll No. 2610990145) | B.E. CSE (1st Year)
+
+Objective:
+Explain client-server architecture and observe HTTP requests and responses using browser developer tools.
+
+Included Files:
+- lab-01-client-server-notes.md: Markdown study notes covering client-server roles, request flow stages, and Chrome DevTools inspection.
+
+Summary of Implementation:
+The notes in lab-01-client-server-notes.md ("Lab 1 Notes: Client-Server Flow and HTTP Inspection") explain how a browser client interacts with web server software such as Nginx, Apache, or Express over ports 80 and 443. The document traces a six-stage request lifecycle from URL input, DNS resolution, and TCP/TLS socket setup to the HTTP GET request, server response headers (`200 OK`, `304 Not Modified`, `Content-Type`, `Cache-Control`), and DOM sub-resource loading. It also records observations from Chrome DevTools Network panel captures on MDN Web Docs (`h2`, `br`/`gzip` compression, Preview, Response, and Timing waterfall) and `httpbin.org/html`.
+
+Testing Note:
+Observed live HTTP traffic in Chrome DevTools (`Ctrl + Shift + I`) under the Network tab with "Disable cache" enabled and the Doc filter active. Verified response headers, raw HTML payloads, and timing breakdown phases across fresh page loads.

@@ -1,0 +1,16 @@
+Lab 05 Details
+Prepared by Angad Singh Sidhu (Roll No. 2610990145) | B.E. CSE (1st Year)
+
+Objective:
+Create a college event webpage incorporating images, audio, and video using HTML5 media elements.
+
+Included Files:
+- lab-05.html: Event webpage embedding HTML5 figure, audio, and video elements.
+- campus.jpg: Local campus photograph used as the poster frame for the `<video>` element.
+- event-fest.webp: Local Rangrezz festival collage displayed in the `<figure>` gallery.
+
+Summary of Implementation:
+This page ("Annual College Tech & Cultural Fest | Chitkara University") pairs `<header>`, `<main>`, and `<footer>` landmarks with three media sections: `#gallery`, `#audio-promo`, and `#video-highlights`. It renders `event-fest.webp` (`720x243`, `loading="lazy"`) inside `<figure>` and `<figcaption>`, embeds `<audio controls preload="metadata">` with `.mp3` and `.ogg` `<source>` paths, and configures `<video controls width="600" height="340" poster="campus.jpg" preload="metadata">` with `.mp4` and `.webm` sources. Fallback text is provided inside both media tags alongside external YouTube links for fest highlights and a campus tour.
+
+Testing Note:
+Verified in a browser that `event-fest.webp` and the `campus.jpg` video poster load cleanly, native audio and video controls render with fallback messaging, and external YouTube links open in new tabs.

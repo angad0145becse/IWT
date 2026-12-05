@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Student Registration Portal</title>
+</head>
+<body>
+  <header>
+    <h1>Student Registration Portal</h1>
+    <p>Fill out the form below to register for the upcoming semester.</p>
+  </header>
+
+  <main>
+    <form action="#" method="post">
+      <fieldset>
+        <legend>Account &amp; Personal Information</legend>
+
+        <p>
+          <label for="full-name">Full Name:</label><br>
+          <input type="text" id="full-name" name="full_name" placeholder="Angad Singh Sidhu">
+        </p>
+
+        <p>
+          <label for="roll-number">Roll Number:</label><br>
+          <input type="text" id="roll-number" name="roll_number" placeholder="2610990145">
+        </p>
+
+        <p>
+          <label for="student-email">Email Address:</label><br>
+          <input type="email" id="student-email" name="student_email" placeholder="student@chitkara.edu.in">
+        </p>
+
+        <p>
+          <label for="account-password">Password:</label><br>
+          <input type="password" id="account-password" name="password" placeholder="Create a password">
+        </p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Academic Details</legend>
+
+        <p>Enrollment Mode:</p>
+        <label>
+          <input type="radio" name="enrollment_mode" value="full-time"> Full-Time On-Campus
+        </label><br>
+        <label>
+          <input type="radio" name="enrollment_mode" value="part-time"> Part-Time
+        </label>
+
+        <p>Areas of Interest:</p>
+        <label>
+          <input type="checkbox" name="interests" value="web-dev"> Web Development
+        </label><br>
+        <label>
+          <input type="checkbox" name="interests" value="ai-ml"> Artificial Intelligence
+        </label><br>
+        <label>
+          <input type="checkbox" name="interests" value="cybersecurity"> Cybersecurity
+        </label>
+
+        <p>
+          <label for="program-select">Program:</label><br>
+          <select id="program-select" name="program">
+            <option value="">-- Select Program --</option>
+            <option value="cse">B.E. Computer Science &amp; Engineering</option>
+            <option value="it">B.E. Information Technology</option>
+            <option value="ece">B.E. Electronics &amp; Communication</option>
+          </select>
+        </p>
+
+        <p>
+          <label for="mailing-address">Mailing Address:</label><br>
+          <textarea id="mailing-address" name="address" rows="4" cols="45" placeholder="Enter your full address"></textarea>
+        </p>
+      </fieldset>
+
+      <p>
+        <button type="submit">Submit Registration</button>
+        <button type="reset">Clear Form</button>
+      </p>
+    </form>
+  </main>
+</body>
+</html>

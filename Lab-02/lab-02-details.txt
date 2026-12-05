@@ -1,0 +1,14 @@
+Lab 02 Details
+Prepared by Angad Singh Sidhu (Roll No. 2610990145) | B.E. CSE (1st Year)
+
+Objective:
+Create a personal profile webpage using HTML5 document structure, headings, paragraphs, text formatting, and hyperlinks.
+
+Included Files:
+- lab-02.html: Personal profile webpage for Angad Singh Sidhu using core HTML5 text and link tags.
+
+Summary of Implementation:
+This page ("Personal Profile | Angad Singh Sidhu") sets up a standard HTML5 document with `<!DOCTYPE html>`, `<html lang="en">`, UTF-8 encoding, and a responsive viewport meta tag. It displays student identity details under `<h1>` and `<h2>` headings separated by `<hr>`, and demonstrates inline formatting tags including `<strong>`, `<em>`, `<mark>`, `<ins>`, `<del>`, `<sub>` (`H2O`), and `<sup>` (`mc2`). The final section provides external `<a target="_blank" rel="noopener noreferrer">` hyperlinks to the Chitkara University website and MDN HTML documentation.
+
+Testing Note:
+Opened lab-02.html in a desktop browser to confirm heading hierarchy, inline formatting rendering, subscript/superscript alignment, and working external links.

@@ -1,0 +1,15 @@
+Lab 08 Details
+Prepared by Angad Singh Sidhu (Roll No. 2610990145) | B.E. CSE (1st Year)
+
+Objective:
+Prepare an online course webpage using suitable meta tags, a favicon, a page title, semantic elements, and basic SEO practices.
+
+Included Files:
+- lab-08.html: Course webpage configured with SEO meta tags, canonical link, and semantic landmarks.
+- favicon.png: Local PNG site icon linked in the document head.
+
+Summary of Implementation:
+Titled "Introduction to Web Technologies (26CSE0106) | Chitkara University", lab-08.html defines `<meta name="description">`, `keywords`, `author`, and `robots` (`index, follow`) alongside `<link rel="icon" type="image/png" href="favicon.png">` and a `<link rel="canonical">` URL. The body structures course details using `<header>`, `<nav aria-label="Course Navigation">`, `<main id="main-content">`, three `<section>` blocks (`#course-overview`, `#core-modules`, `#outcomes`) with `<article>` subsections, and a `<footer>`. Clear heading levels (`h1` to `h3`) and keyword-relevant copy align with the page metadata.
+
+Testing Note:
+Inspected the browser tab and DevTools Elements panel to verify `favicon.png` rendering, valid `<head>` metadata tags, and working section anchor links.

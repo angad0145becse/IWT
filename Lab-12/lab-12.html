@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Profile | Angad Singh Sidhu</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+      color: #1f2937;
+      line-height: 1.6;
+      background-color: #f1f5f9;
+      padding: 2rem;
+    }
+
+    p {
+      color: #0f766e;
+      margin: 0.4rem 0;
+    }
+
+    .profile-card {
+      max-width: 600px;
+      margin: 0 auto;
+      padding: 1.5rem;
+      background-color: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+    }
+
+    .status-text {
+      color: #1d4ed8;
+    }
+
+    #student-heading {
+      color: #17365d;
+      margin-top: 0;
+    }
+
+    .profile-card > header {
+      border-bottom: 2px solid #e2e8f0;
+      margin-bottom: 1rem;
+      padding-bottom: 0.5rem;
+    }
+
+    .profile-card p.highlight {
+      color: #b45309;
+      font-weight: 700;
+    }
+
+    h2 + p {
+      font-style: italic;
+    }
+
+    input[type="email"] {
+      border: 2px solid #15803d;
+      padding: 0.45rem 0.65rem;
+      border-radius: 6px;
+      width: 100%;
+      max-width: 320px;
+      font: inherit;
+    }
+
+    a[target="_blank"] {
+      color: #1d4ed8;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <section class="profile-card">
+    <header>
+      <h1 id="student-heading">Angad Singh Sidhu</h1>
+      <p>Roll No: 2610990145 &bull; Chitkara University</p>
+    </header>
+
+    <h2>Academic Profile</h2>
+    <p>Undergraduate student pursuing B.E. in Computer Science &amp; Engineering.</p>
+    <p class="status-text highlight">
+      Department: Computer Science &amp; Engineering (Batch 2026)
+    </p>
+
+    <p>
+      <label for="stu-email">University Email:</label><br>
+      <input id="stu-email" type="email" placeholder="angad@chitkara.edu.in">
+    </p>
+
+    <p>
+      Portfolio: <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub Profile</a>
+    </p>
+  </section>
+</body>
+</html>

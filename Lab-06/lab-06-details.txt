@@ -1,0 +1,14 @@
+Lab 06 Details
+Prepared by Angad Singh Sidhu (Roll No. 2610990145) | B.E. CSE (1st Year)
+
+Objective:
+Create an HTML5 student registration form using text fields, password fields, radio buttons, checkboxes, dropdown lists, text areas, and buttons.
+
+Included Files:
+- lab-06.html: Student registration form grouped into personal and academic fieldsets.
+
+Summary of Implementation:
+Built under the title "Online Student Registration Portal", lab-06.html uses `<form action="#" method="post">` divided into two `<fieldset>` groups with `<legend>` headings ("Account & Personal Information" and "Academic Details"). The first group captures text inputs for full name and roll number (`2610990145`), an email input, and a password input, each paired with a `<label for="...">`. The second group includes `enrollment_mode` radio buttons, `interests` checkboxes, a `<select>` dropdown for CSE/IT/ECE programs, a multi-line `<textarea>` for mailing address, and submit/reset `<button>` controls.
+
+Testing Note:
+Tested the form in a browser to confirm radio button mutual exclusion, multi-select checkboxes, dropdown option selection, and reset clearing across all fields.

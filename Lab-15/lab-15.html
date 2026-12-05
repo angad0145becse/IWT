@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Chronicle | Chitkara University News</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      font-size: 100%;
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+      line-height: 1.6;
+      background-color: #f4f6f9;
+      color: #1e293b;
+    }
+
+    .hero-header {
+      min-height: 22vh;
+      padding: 4vh 5vw;
+      background-color: #17365d;
+      color: #ffffff;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .hero-header h1 {
+      margin: 0;
+      font-size: clamp(1.6rem, 3.5vw, 2.6rem);
+    }
+
+    .hero-header p {
+      margin: 0.5rem 0 0;
+      font-size: 1.05rem;
+      color: #cbd5e1;
+    }
+
+    .layout {
+      width: 92%;
+      max-width: 1140px;
+      margin: 2rem auto;
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 1.5rem;
+    }
+
+    .articles-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.25rem;
+    }
+
+    .lead-story {
+      grid-column: 1 / -1;
+    }
+
+    article,
+    aside {
+      background-color: #ffffff;
+      border: 1px solid #dbe3ee;
+      border-radius: 10px;
+      padding: 1.25em;
+    }
+
+    h2 {
+      margin-top: 0;
+      font-size: 1.25rem;
+      color: #17365d;
+    }
+
+    @media (max-width: 900px) {
+      .layout {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .hero-header {
+        text-align: center;
+        padding: 3vh 4vw;
+      }
+
+      .articles-grid {
+        grid-template-columns: 1fr;
+      }
+
+      article,
+      aside {
+        padding: 1em;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero-header">
+    <h1>Campus Chronicle</h1>
+    <p>Student News, Events &amp; Department Updates &bull; Chitkara University</p>
+  </header>
+
+  <main class="layout">
+    <section class="articles-grid" aria-label="Featured News">
+      <article class="lead-story">
+        <h2>Annual Innovation &amp; Web Engineering Summit Announced</h2>
+        <p>
+          Students across all engineering streams are invited to showcase responsive web applications,
+          accessibility audits, and open-source tools at the main auditorium next month.
+        </p>
+      </article>
+
+      <article>
+        <h2>New High-Speed Lab Network</h2>
+        <p>Upgraded campus lab workstations now support faster local builds and cloud deployments.</p>
+      </article>
+
+      <article>
+        <h2>Coding Club Hack Night</h2>
+        <p>Weekly peer debugging sessions every Friday evening in Block B.</p>
+      </article>
+    </section>
+
+    <aside aria-label="Quick Bulletins">
+      <h2>Bulletin Board</h2>
+      <ul>
+        <li>Lab evaluation dates published on portal</li>
+        <li>GitHub Student Developer Pack workshop on Saturday</li>
+        <li>Library extended reading hours during exam week</li>
+      </ul>
+    </aside>
+  </main>
+</body>
+</html>

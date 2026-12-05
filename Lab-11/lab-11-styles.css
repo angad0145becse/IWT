@@ -1,0 +1,31 @@
+:root {
+  --brand-primary: #17365d;
+  --brand-accent: #0f766e;
+  --text-body: #1e293b;
+}
+
+body {
+  margin: 0;
+  padding: 2rem;
+  font-family: "Georgia", "Times New Roman", serif;
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--text-body);
+  background-color: #f8fafc;
+}
+
+.external-card {
+  width: 90%;
+  max-width: 720px;
+  margin: 1.5rem auto;
+  padding: 1.5rem;
+  border-left: 5px solid var(--brand-accent);
+  background-color: #ffffff;
+}
+
+.external-text {
+  font-size: 1.05rem;
+  color: rgb(15, 118, 110);
+  text-align: justify;
+  text-indent: 1.5em;
+}

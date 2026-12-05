@@ -1,0 +1,14 @@
+Lab 09 Details
+Prepared by Angad Singh Sidhu (Roll No. 2610990145) | B.E. CSE (1st Year)
+
+Objective:
+Create a student portal webpage with organized navigation, structured content, forms, and feedback messages.
+
+Included Files:
+- lab-09.html: Styled student portal featuring navigation, status actions, query form, and feedback banner.
+
+Summary of Implementation:
+This portal ("Student Portal | Chitkara University") pairs semantic landmarks with internal CSS custom properties (`--bg-page`, `--primary`, `--accent`, `--status-bg`), a wrapping `.topbar` Flexbox header, and a `.container` CSS Grid layout of `.card` panels. Section `#overview` displays student details (Angad Singh Sidhu, Roll No: 2610990145) and action buttons to inspect or clear lab submission status, while `#support-form` provides a category `<select>` and required `<textarea>` query form. A small inline script updates `#feedback-box` (`role="status"`, `aria-live="polite"`) whenever status buttons are clicked or the form is submitted.
+
+Testing Note:
+Tested navigation links, status check/clear buttons, and form submission in Chrome to verify that `#feedback-box` toggles visibility and resets the form cleanly.

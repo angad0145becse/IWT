@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration | Form Validation</title>
+</head>
+<body>
+  <header>
+    <h1>Student Registration Form</h1>
+    <p>Please complete all required fields (*) accurately.</p>
+  </header>
+
+  <main>
+    <form action="#" method="post">
+      <p>
+        <label for="student-name">Full Name * (3-50 characters):</label><br>
+        <input
+          type="text"
+          id="student-name"
+          name="student_name"
+          minlength="3"
+          maxlength="50"
+          pattern="[A-Za-z .'-]{3,50}"
+          title="Enter 3 to 50 letters, spaces, dots, apostrophes, or hyphens."
+          placeholder="Angad Singh Sidhu"
+          required
+        >
+      </p>
+
+      <p>
+        <label for="student-id">Roll Number * (10 digits):</label><br>
+        <input
+          type="text"
+          id="student-id"
+          name="roll_number"
+          minlength="10"
+          maxlength="10"
+          pattern="[0-9]{10}"
+          title="Enter your 10-digit roll number."
+          placeholder="2610990145"
+          required
+        >
+      </p>
+
+      <p>
+        <label for="email">University Email *:</label><br>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          maxlength="100"
+          placeholder="student@chitkara.edu.in"
+          required
+        >
+      </p>
+
+      <p>
+        <label for="age">Age * (16-65):</label><br>
+        <input
+          type="number"
+          id="age"
+          name="age"
+          min="16"
+          max="65"
+          step="1"
+          required
+        >
+      </p>
+
+      <p>
+        <label for="phone">Mobile Number * (10 digits):</label><br>
+        <input
+          type="tel"
+          id="phone"
+          name="phone"
+          pattern="[0-9]{10}"
+          maxlength="10"
+          title="Enter a 10-digit mobile number."
+          placeholder="9876543210"
+          required
+        >
+      </p>
+
+      <p>
+        <label for="postal-code">PIN Code * (6 digits):</label><br>
+        <input
+          type="text"
+          id="postal-code"
+          name="postal_code"
+          pattern="[1-9][0-9]{5}"
+          maxlength="6"
+          title="Enter a valid 6-digit PIN code."
+          required
+        >
+      </p>
+
+      <p>
+        <label for="portfolio-url">GitHub / Portfolio URL (optional):</label><br>
+        <input
+          type="url"
+          id="portfolio-url"
+          name="portfolio_url"
+          placeholder="https://github.com/username"
+        >
+      </p>
+
+      <p>
+        <label for="start-date">Joining Date *:</label><br>
+        <input
+          type="date"
+          id="start-date"
+          name="start_date"
+          min="2026-01-01"
+          max="2027-12-31"
+          required
+        >
+      </p>
+
+      <p>
+        <button type="submit">Register</button>
+        <button type="reset">Reset</button>
+      </p>
+    </form>
+  </main>
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Portal | Chitkara University</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body id="top" class="bg-light">
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-semibold" href="#top">Student Portal</a>
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#portalNav"
+        aria-controls="portalNav"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="portalNav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="#dashboard">Dashboard</a></li>
+          <li class="nav-item"><a class="nav-link" href="#courses">Courses</a></li>
+          <li class="nav-item"><a class="nav-link" href="#support">Support Form</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container my-4" id="dashboard">
+    <div class="p-4 mb-4 bg-white border rounded-3">
+      <h1 class="h3 mb-1">Welcome, Angad Singh Sidhu (Roll No: 2610990145)</h1>
+      <p class="text-secondary mb-3">Access enrolled courses, lab schedules, and academic support from your dashboard.</p>
+      <a href="#support" class="btn btn-primary me-2">Raise Support Ticket</a>
+      <a href="#courses" class="btn btn-outline-secondary">View Enrolled Courses</a>
+    </div>
+
+    <section id="courses" class="mb-4">
+      <h2 class="h4 mb-3">Enrolled Subjects</h2>
+      <div class="row g-3">
+        <div class="col-md-6">
+          <div class="card h-100">
+            <div class="card-body">
+              <h3 class="h5 card-title">26CSE0106: Introduction to Web Technologies</h3>
+              <p class="card-text text-secondary">HTML5, CSS3, Responsive Web Design, Bootstrap 5, and GitHub Pages Deployment.</p>
+              <span class="badge text-bg-success">Lab Active</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card h-100">
+            <div class="card-body">
+              <h3 class="h5 card-title">Data Structures &amp; Problem Solving</h3>
+              <p class="card-text text-secondary">Core algorithmic thinking, complexity analysis, and structured programming.</p>
+              <span class="badge text-bg-info">In Progress</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="support" class="card">
+      <div class="card-body">
+        <h2 class="h4 card-title mb-3">Student Helpdesk Form</h2>
+        <form id="portalSupportForm">
+          <div class="row g-3">
+            <div class="col-md-6">
+              <label for="portalEmail" class="form-label">Student Email</label>
+              <input type="email" class="form-control" id="portalEmail" placeholder="angad@chitkara.edu.in" required>
+            </div>
+            <div class="col-md-6">
+              <label for="portalCategory" class="form-label">Category</label>
+              <select id="portalCategory" class="form-select">
+                <option value="Lab Practical Submission">Lab Practical Submission</option>
+                <option value="Attendance Query">Attendance Query</option>
+                <option value="Portal Login Issue">Portal Login Issue</option>
+              </select>
+            </div>
+            <div class="col-12">
+              <label for="portalMsg" class="form-label">Message</label>
+              <textarea id="portalMsg" class="form-control" rows="3" required></textarea>
+            </div>
+            <div class="col-12">
+              <button type="submit" class="btn btn-success">Submit Query</button>
+              <button type="reset" class="btn btn-outline-secondary ms-2">Reset</button>
+            </div>
+          </div>
+        </form>
+        <div id="portalFeedback" class="mt-3" role="status" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    document.getElementById("portalSupportForm").addEventListener("submit", function (event) {
+      event.preventDefault();
+      const cat = document.getElementById("portalCategory").value;
+      document.getElementById("portalFeedback").innerHTML =
+        `<div class="alert alert-success mb-0">Query submitted under <strong>${cat}</strong>.</div>`;
+      this.reset();
+    });
+  </script>
+</body>
+</html>

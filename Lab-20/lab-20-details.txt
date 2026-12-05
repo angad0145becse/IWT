@@ -1,0 +1,16 @@
+Lab 20 Details
+Prepared by Angad Singh Sidhu (Roll No. 2610990145) | B.E. CSE (1st Year)
+
+Objective:
+Identify and correct HTML, CSS, alignment, and link errors using browser developer tools and validate the corrected page.
+
+Included Files:
+- initial-drafts/lab-20-draft.html: Baseline portal draft containing HTML, CSS, layout, and link errors.
+- lab-20.html: Corrected and validated Chitkara College Information Portal.
+- lab-20-fixes.md: Inspection journal detailing each defect found and how it was fixed.
+
+Summary of Implementation:
+Working on "Chitkara College Information Portal", lab-20.html resolves four categories of faults present in `initial-drafts/lab-20-draft.html`. It adds `<!DOCTYPE html>`, `lang="en"`, UTF-8, and viewport metadata; fixes the `background-colr` typo and missing header semicolon; replaces the rigid `960px` body width and `float: left` `.card` layout with `box-sizing: border-box`, a wrapping Flexbox header, and a fluid `<main>` (`max-width: 900px`). It also corrects `#admisssions` and `departments_old.html` links, closes unclosed `<h2>` and `<p>` tags in `#admissions`, replaces the wrapper `<div>` with `<main>`, and adds `<footer>`.
+
+Testing Note:
+Compared `initial-drafts/lab-20-draft.html` against `lab-20.html` in Chrome DevTools and the W3C validator, confirming zero CSS warnings, functioning section links, and proper wrapping on narrow screens.

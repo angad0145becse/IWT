@@ -1,0 +1,15 @@
+Lab 22 Details
+Prepared by Angad Singh Sidhu (Roll No. 2610990145) | B.E. CSE (1st Year)
+
+Objective:
+Prepare a static student portfolio for deployment on GitHub Pages and document the publishing steps.
+
+Included Files:
+- lab-22.html: Static student portfolio page displaying relative-path structure and GitHub Pages deployment commands.
+- lab-22-github-pages.md: Walkthrough documenting repository initialization, Pages branch settings, and live site checks.
+
+Summary of Implementation:
+This page ("Angad Singh Sidhu | GitHub Pages Portfolio") presents a clean `<main class="container">` layout (`max-width: 720px`) with a `<meta name="description">`, a `.status-pill` badge ("Hosted on GitHub Pages"), and a `<pre>` command block listing `git init`, `git add .`, `git commit`, `git branch -M main`, `git remote add origin`, and `git push -u origin main`. Its companion guide, `lab-22-github-pages.md`, explains renaming `lab-22.html` to `index.html` in a clean repository root, enabling GitHub Settings -> Pages (`main` branch, `/ (root)`), and avoiding absolute paths so project subpaths resolve cleanly.
+
+Testing Note:
+Rendered lab-22.html locally in Chrome to verify card spacing, horizontal scrolling on the `<pre>` command block on narrow viewports, and documented the DevTools `200 OK` / `404`-free verification checklist for the published Pages URL.

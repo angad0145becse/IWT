@@ -1,0 +1,14 @@
+Lab 19 Details
+Prepared by Angad Singh Sidhu (Roll No. 2610990145) | B.E. CSE (1st Year)
+
+Objective:
+Build a student portal interface using Bootstrap navigation, forms, buttons, cards, and grid components.
+
+Included Files:
+- lab-19.html: Bootstrap 5.3.3 student portal featuring navbar, course cards, and helpdesk form.
+
+Summary of Implementation:
+This page ("Student Portal | Chitkara University") integrates a sticky collapsible `navbar-expand-lg` navigation bar (`#portalNav`), a welcome header card for Angad Singh Sidhu (Roll No: 2610990145) with `.btn-primary` and `.btn-outline-secondary` actions, and a two-column `.row.g-3` card grid for enrolled courses (`26CSE0106` and Data Structures). Below the cards, `#support` presents `#portalSupportForm` built with Bootstrap `.form-control`, `.form-select`, and grid columns. Submitting the form prevents reload and writes a `.alert.alert-success` confirmation into `#portalFeedback` (`role="status"`, `aria-live="polite"`).
+
+Testing Note:
+Tested the collapsible mobile navbar toggle, responsive two-column card layout, and helpdesk form validation and alert feedback in Chrome.

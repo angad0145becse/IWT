@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Portal | Chitkara University</title>
+  <style>
+    :root {
+      --bg-page: #f4f6fa;
+      --bg-surface: #ffffff;
+      --primary: #163a63;
+      --primary-hover: #0f2947;
+      --accent: #1d6fa5;
+      --text-main: #1f2933;
+      --text-muted: #52606d;
+      --border: #d9e2ec;
+      --status-bg: #eef6fc;
+      --status-border: #1d6fa5;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+      line-height: 1.6;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+    }
+
+    .topbar {
+      background-color: var(--primary);
+      color: #ffffff;
+      padding: 1rem 1.5rem;
+    }
+
+    .topbar-inner {
+      max-width: 920px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .brand h1 {
+      margin: 0;
+      font-size: 1.35rem;
+    }
+
+    .brand p {
+      margin: 0.15rem 0 0;
+      font-size: 0.875rem;
+      color: #d9e2ec;
+    }
+
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      gap: 1.25rem;
+    }
+
+    nav a {
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 0.25rem 0;
+      border-bottom: 2px solid transparent;
+    }
+
+    nav a:hover,
+    nav a:focus-visible {
+      border-bottom-color: #90cdf4;
+      outline: none;
+    }
+
+    .container {
+      max-width: 920px;
+      margin: 2rem auto;
+      padding: 0 1.5rem;
+      display: grid;
+      gap: 1.5rem;
+    }
+
+    .card {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.5rem;
+    }
+
+    .card h2 {
+      margin-top: 0;
+      font-size: 1.2rem;
+      color: var(--primary);
+    }
+
+    .hint {
+      color: var(--text-muted);
+      font-size: 0.92rem;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-top: 1rem;
+    }
+
+    button {
+      font: inherit;
+      font-weight: 600;
+      padding: 0.6rem 1.15rem;
+      border-radius: 6px;
+      border: 1px solid transparent;
+      cursor: pointer;
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover,
+    .btn-primary:focus-visible {
+      background-color: var(--primary-hover);
+    }
+
+    .btn-secondary {
+      background-color: #ffffff;
+      color: var(--primary);
+      border-color: var(--border);
+    }
+
+    .btn-secondary:hover,
+    .btn-secondary:focus-visible {
+      background-color: var(--bg-page);
+    }
+
+    .form-group {
+      margin-bottom: 1rem;
+    }
+
+    label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 0.35rem;
+    }
+
+    input,
+    select,
+    textarea {
+      width: 100%;
+      max-width: 520px;
+      font: inherit;
+      padding: 0.55rem 0.7rem;
+      border: 1px solid #9fb3c8;
+      border-radius: 6px;
+      background-color: #ffffff;
+      color: var(--text-main);
+    }
+
+    input:focus,
+    select:focus,
+    textarea:focus {
+      outline: 2px solid var(--accent);
+      outline-offset: 1px;
+    }
+
+    .feedback-banner {
+      display: none;
+      margin-top: 1rem;
+      padding: 0.85rem 1rem;
+      border-left: 4px solid var(--status-border);
+      background-color: var(--status-bg);
+      border-radius: 6px;
+      color: var(--primary);
+      font-weight: 500;
+    }
+
+    .feedback-banner.visible {
+      display: block;
+    }
+
+    footer {
+      max-width: 920px;
+      margin: 0 auto 2.5rem;
+      padding: 0 1.5rem;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <h1>Student Portal</h1>
+        <p>Announcements, Lab Status &amp; Academic Helpdesk</p>
+      </div>
+      <nav aria-label="Portal Navigation">
+        <ul>
+          <li><a href="#overview">Dashboard</a></li>
+          <li><a href="#support-form">Helpdesk</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="overview" class="card" aria-labelledby="overview-heading">
+      <h2 id="overview-heading">Student Dashboard</h2>
+      <p>
+        <strong>Student:</strong> Angad Singh Sidhu (Roll No: 2610990145) &bull; Semester 2, B.E. CSE
+      </p>
+      <p class="hint">
+        Check your current lab evaluation status or submit an academic query below.
+      </p>
+      <div class="actions">
+        <button type="button" id="check-status-btn" class="btn-primary">Check Submission Status</button>
+        <button type="button" id="clear-feedback-btn" class="btn-secondary">Clear Message</button>
+      </div>
+      <div id="feedback-box" class="feedback-banner" role="status" aria-live="polite"></div>
+    </section>
+
+    <section id="support-form" class="card" aria-labelledby="support-heading">
+      <h2 id="support-heading">Submit Academic Query</h2>
+      <p class="hint">Need help with lab schedules, attendance, or course materials? Send a message below.</p>
+      <form id="query-form">
+        <div class="form-group">
+          <label for="topic">Category</label>
+          <select id="topic" name="topic">
+            <option value="Lab Practicals">Lab Practicals</option>
+            <option value="Course Schedule">Course Schedule</option>
+            <option value="Portal Access">Portal Access</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="details">Message</label>
+          <textarea id="details" name="details" rows="3" placeholder="Enter your query..." required></textarea>
+        </div>
+
+        <button type="submit" class="btn-primary">Send Query</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Student Services Portal &bull; Chitkara University</p>
+  </footer>
+
+  <script>
+    const feedbackBox = document.getElementById("feedback-box");
+    const checkStatusBtn = document.getElementById("check-status-btn");
+    const clearFeedbackBtn = document.getElementById("clear-feedback-btn");
+    const queryForm = document.getElementById("query-form");
+
+    function showFeedback(message) {
+      feedbackBox.textContent = message;
+      feedbackBox.classList.add("visible");
+    }
+
+    checkStatusBtn.addEventListener("click", () => {
+      showFeedback("Status: All practical files are submitted and up to date.");
+    });
+
+    clearFeedbackBtn.addEventListener("click", () => {
+      feedbackBox.textContent = "";
+      feedbackBox.classList.remove("visible");
+    });
+
+    queryForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+      const topic = document.getElementById("topic").value;
+      showFeedback(`Your query under "${topic}" has been submitted.`);
+      queryForm.reset();
+    });
+  </script>
+</body>
+</html>

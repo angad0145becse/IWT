@@ -1,0 +1,15 @@
+Lab 11 Details
+Prepared by Angad Singh Sidhu (Roll No. 2610990145) | B.E. CSE (1st Year)
+
+Objective:
+Style a webpage using inline, internal, and external CSS, demonstrating selectors, colors, typography, and text styling.
+
+Included Files:
+- lab-11.html: Webpage combining inline `<h1>` styling, internal `<style>` rules, and an external CSS link.
+- lab-11-styles.css: External stylesheet defining `:root` custom color properties, base body typography, `.external-card`, and `.external-text`.
+
+Summary of Implementation:
+Titled "Department Typography & Styling", lab-11.html demonstrates all three CSS styling methods on a single notice card layout. The external `lab-11-styles.css` file defines `:root` variables, `Georgia` serif body text, `.external-card` spacing with a left accent border, and `.external-text` styled with `rgb()` color, `text-align: justify`, and `text-indent: 1.5em`. Internal CSS styles `h2` headings (`hsl()` color, uppercase, `letter-spacing`) and `.internal-note` (`Courier New` monospace, `word-spacing`), while `<h1>` uses inline CSS for hex color, center alignment, and underlined `Arial` text.
+
+Testing Note:
+Opened lab-11.html in Chrome DevTools to confirm that `lab-11-styles.css` loads without path errors and that inline, internal, and external typography rules apply to their intended elements.

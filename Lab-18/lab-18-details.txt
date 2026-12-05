@@ -1,0 +1,14 @@
+Lab 18 Details
+Prepared by Angad Singh Sidhu (Roll No. 2610990145) | B.E. CSE (1st Year)
+
+Objective:
+Develop an academic departments overview using the Bootstrap grid system and utility classes.
+
+Included Files:
+- lab-18.html: Three-department overview built with Bootstrap 5.3.3 grid and utility classes.
+
+Summary of Implementation:
+Titled "Academic Departments Overview", lab-18.html loads Bootstrap `5.3.3` CSS and JS from jsDelivr CDN and builds the interface strictly with Bootstrap classes and zero custom CSS rules. A `.bg-primary` header introduces the School of Engineering & Technology, followed by a `.container` and `.row.g-4` grid displaying equal-height (`h-100`) cards for Computer Science & Engineering, Electronics & Communication, and Mechanical Engineering. Responsive column breakpoints (`col-12 col-md-6 col-lg-4` and `col-12 col-md-12 col-lg-4`) pair with Flex, spacing, border, shadow, and badge utilities.
+
+Testing Note:
+Checked responsive grid behavior across single-column mobile, two-over-one tablet (`md`), and three-column desktop (`lg`) widths in browser DevTools.

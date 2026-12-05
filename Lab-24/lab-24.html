@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Campus Connect | Chitkara University Student Portal for courses, campus events, and academic support.">
+  <meta name="keywords" content="Campus Connect, Chitkara University, Student Portal, Courses, Events">
+  <meta name="author" content="Angad Singh Sidhu (2610990145)">
+  <title>Campus Connect | Chitkara University Student Portal</title>
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    :root {
+      --brand-dark: #17365d;
+      --brand-mid: #1d6fa5;
+      --surface-bg: #f6f8fb;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+      background-color: var(--surface-bg);
+      color: #1e293b;
+    }
+
+    a:focus-visible,
+    button:focus-visible,
+    input:focus-visible,
+    select:focus-visible,
+    textarea:focus-visible {
+      outline: 3px solid #f59e0b;
+      outline-offset: 2px;
+    }
+
+    .hero {
+      background: linear-gradient(125deg, var(--brand-dark), var(--brand-mid));
+      color: #ffffff;
+      padding: 4.5rem 1rem;
+    }
+
+    .resource-card {
+      height: 100%;
+      border: 1px solid #dbe3ee;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .resource-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 22px rgba(23, 54, 93, 0.12);
+    }
+
+    .badge-featured::before {
+      content: "ACTIVE ";
+      font-weight: 700;
+    }
+
+    .event-thumb {
+      width: 100%;
+      height: 210px;
+      object-fit: cover;
+    }
+
+    footer {
+      background-color: var(--brand-dark);
+      color: #ffffff;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .resource-card {
+        transition: none;
+      }
+    }
+  </style>
+</head>
+<body id="top">
+  <a class="visually-hidden-focusable p-2 bg-warning text-dark fw-bold" href="#main">Skip to main content</a>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top" aria-label="Primary Navigation">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#top">Campus Connect</a>
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#mainNav"
+        aria-controls="mainNav"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#resources">Resources</a></li>
+          <li class="nav-item"><a class="nav-link" href="#schedule">Schedule</a></li>
+          <li class="nav-item"><a class="nav-link" href="#events">Events</a></li>
+          <li class="nav-item"><a class="nav-link" href="#feedback">Feedback</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero text-center">
+    <div class="container">
+      <span class="badge text-bg-light text-primary mb-2 badge-featured">Chitkara University</span>
+      <h1 class="display-5 fw-bold">Your Campus, Connected</h1>
+      <p class="lead mb-4">Access course schedules, upcoming university events, and student support in one place.</p>
+      <div class="d-flex justify-content-center gap-2 flex-wrap">
+        <a class="btn btn-light btn-lg fw-semibold" href="#resources">Explore Resources</a>
+        <a class="btn btn-outline-light btn-lg" href="#feedback">Submit Query</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="container py-5">
+    <section id="resources" class="mb-5" aria-labelledby="resources-heading">
+      <h2 id="resources-heading" class="h3 mb-4">Student Resources</h2>
+      <div class="row g-4">
+        <div class="col-12 col-md-4">
+          <article class="card resource-card">
+            <div class="card-body d-flex flex-column justify-content-between">
+              <div>
+                <h3 class="h5">Course Material</h3>
+                <p class="text-secondary">Access structured HTML5, CSS3, and Bootstrap lab guides and reference links.</p>
+              </div>
+              <a href="#schedule" class="btn btn-primary align-self-start">View Lab Plan</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-12 col-md-4">
+          <article class="card resource-card">
+            <div class="card-body d-flex flex-column justify-content-between">
+              <div>
+                <h3 class="h5">Campus Events</h3>
+                <p class="text-secondary">Stay updated on hackathons, design reviews, and department seminars.</p>
+              </div>
+              <a href="#events" class="btn btn-primary align-self-start">View Events</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-12 col-md-4">
+          <article class="card resource-card">
+            <div class="card-body d-flex flex-column justify-content-between">
+              <div>
+                <h3 class="h5">Student Support</h3>
+                <p class="text-secondary">Reach faculty mentors or submit portal feedback with instant confirmation.</p>
+              </div>
+              <a href="#feedback" class="btn btn-primary align-self-start">Contact Support</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="schedule" class="mb-5" aria-labelledby="schedule-heading">
+      <h2 id="schedule-heading" class="h3 mb-3">Semester Lab Schedule</h2>
+      <div class="table-responsive bg-white border rounded-3 p-3">
+        <table class="table table-hover align-middle mb-0">
+          <thead class="table-light">
+            <tr>
+              <th scope="col">Unit</th>
+              <th scope="col">Subject Area</th>
+              <th scope="col">Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Unit 1</td>
+              <td>Web Architecture, Semantic HTML5, Forms &amp; Accessibility</td>
+              <td><span class="badge text-bg-success">Completed</span></td>
+            </tr>
+            <tr>
+              <td>Unit 2</td>
+              <td>CSS3 Styling, Box Model, Flexbox &amp; Responsive Media Queries</td>
+              <td><span class="badge text-bg-success">Completed</span></td>
+            </tr>
+            <tr>
+              <td>Unit 3</td>
+              <td>Bootstrap Framework, Testing, Optimization &amp; Hosting</td>
+              <td><span class="badge text-bg-primary">In Progress</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="events" class="mb-5" aria-labelledby="events-heading">
+      <h2 id="events-heading" class="h3 mb-3">Campus &amp; Upcoming Events</h2>
+      <div class="row g-4">
+        <div class="col-12 col-md-6">
+          <div class="p-4 bg-white border rounded-3 h-100">
+            <img
+              src="campus.jpg"
+              alt="Chitkara University Punjab campus main entrance"
+              width="693"
+              height="442"
+              loading="lazy"
+              class="event-thumb rounded mb-3"
+            >
+            <h3 class="h5 mb-1">Chitkara University Campus</h3>
+            <p class="text-secondary mb-0">Explore academic blocks, computing labs, and student innovation centers.</p>
+          </div>
+        </div>
+        <div class="col-12 col-md-6">
+          <div class="p-4 bg-white border rounded-3 h-100">
+            <img
+              src="event-fest.webp"
+              alt="Rangrezz 25 cultural and theatre festival collage at Chitkara University"
+              width="1024"
+              height="346"
+              loading="lazy"
+              class="event-thumb rounded mb-3"
+            >
+            <h3 class="h5 mb-1">Rangrezz Cultural &amp; Tech Fest</h3>
+            <p class="text-secondary mb-0">Annual inter-college festival celebrating theatre, music, and student projects.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="feedback" aria-labelledby="feedback-heading">
+      <h2 id="feedback-heading" class="h3 mb-3">Student Feedback &amp; Query Form</h2>
+      <form id="feedbackForm" class="bg-white border rounded-3 p-4">
+        <div class="row g-3">
+          <div class="col-md-6">
+            <label class="form-label fw-semibold" for="studentName">Full Name</label>
+            <input class="form-control" id="studentName" name="student_name" placeholder="Angad Singh Sidhu" required minlength="2" maxlength="50">
+          </div>
+          <div class="col-md-6">
+            <label class="form-label fw-semibold" for="studentEmail">Email Address</label>
+            <input class="form-control" id="studentEmail" name="student_email" type="email" placeholder="angad@chitkara.edu.in" required>
+          </div>
+          <div class="col-12">
+            <label class="form-label fw-semibold" for="comments">Message</label>
+            <textarea class="form-control" id="comments" name="comments" rows="3" minlength="5" required></textarea>
+          </div>
+          <div class="col-12">
+            <button class="btn btn-success px-4" type="submit">Submit Feedback</button>
+          </div>
+        </div>
+        <p id="status" class="mt-3 mb-0 fw-semibold text-success" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="text-center p-4 mt-5">
+    <p class="mb-1 fw-semibold">Campus Connect &bull; Angad Singh Sidhu (Roll No: 2610990145)</p>
+    <p class="mb-0 small text-white-50">Chitkara University, Punjab</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    document.getElementById("feedbackForm").addEventListener("submit", function (event) {
+      event.preventDefault();
+      const name = document.getElementById("studentName").value.trim();
+      document.getElementById("status").textContent =
+        `Thank you, ${name}! Your feedback has been recorded.`;
+      this.reset();
+    });
+  </script>
+</body>
+</html>

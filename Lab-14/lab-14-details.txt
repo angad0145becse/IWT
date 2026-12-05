@@ -1,0 +1,14 @@
+Lab 14 Details
+Prepared by Angad Singh Sidhu (Roll No. 2610990145) | B.E. CSE (1st Year)
+
+Objective:
+Develop a responsive cafeteria menu using CSS Flexbox for alignment, spacing, wrapping, and sizing.
+
+Included Files:
+- lab-14.html: Responsive Square One Food Court menu styled with CSS Flexbox.
+
+Summary of Implementation:
+This page ("Campus Cafeteria Menu") uses Flexbox on three layout levels: `.page-header` aligns the heading and subtitle with `justify-content: space-between` and `flex-wrap: wrap`, `.menu-grid` arranges four `.menu-card` items (`flex: 1 1 260px; max-width: 320px;`) with `20px` gaps and `align-items: stretch`, and each `.menu-card` uses `flex-direction: column` with `justify-content: space-between`. Inside every card, `.card-footer` aligns the item price and category badge (`Veg`, `Popular`, `Healthy`, `Beverage`) horizontally along the bottom edge. Four menu items (Grilled Veg Sandwich, Masala Dosa, Seasonal Fruit Bowl, Cold Coffee) are included.
+
+Testing Note:
+Resized the browser viewport across desktop, tablet, and narrow mobile widths to verify multi-row wrapping, equal card heights per row, and bottom-aligned footers.

@@ -1,0 +1,19 @@
+Lab 21 Details
+Prepared by Angad Singh Sidhu (Roll No. 2610990145) | B.E. CSE (1st Year)
+
+Objective:
+Test a responsive campus event webpage across browsers and screen sizes, and optimize image and media resources.
+
+Included Files:
+- initial-drafts/lab-21-draft.html: Unoptimized baseline draft with fixed `980px` container, duplicate `<style>` blocks, and `preload="auto"` video.
+- lab-21.html: Optimized responsive campus and events page using `<picture>`, preload hints, and lazy loading.
+- lab-21-optimization.md: Optimization journal comparing the unoptimized baseline against the revised build.
+- campus.jpg: Primary campus entrance image (`693x442`), preloaded in `<head>` and reused as video `poster`.
+- campus-small.jpg: Smaller campus entrance image served to screens up to `600px` wide.
+- event-fest.webp: WebP cultural festival collage (`1024x346`) loaded with `loading="lazy"` and `decoding="async"`.
+
+Summary of Implementation:
+Titled "Chitkara University Events & Campus", lab-21.html eliminates horizontal overflow and heavy initial media loads found in `initial-drafts/lab-21-draft.html`. It consolidates duplicate `<style>` blocks, adds the viewport meta tag and `@media (max-width: 600px)` rules, and replaces `.container { width: 980px; }` with `width: min(92%, 960px)` on `<main>` plus fluid `width: 100%; height: auto;` rules on `img` and `video`. Media delivery is tuned via `<link rel="preload" as="image" href="campus.jpg">`, an art-directed `<picture>` element (`campus-small.jpg` for mobile, `campus.jpg` with `fetchpriority="high"` for larger screens), `loading="lazy"` on `event-fest.webp`, and `preload="metadata"` with `aspect-ratio: 16 / 9` and `playsinline` on `<video>`.
+
+Testing Note:
+Tested `initial-drafts/lab-21-draft.html` and `lab-21.html` side by side in Chrome DevTools across `360px` mobile, `768px` tablet, and `1280px` desktop widths, confirming zero horizontal overflow and deferred below-the-fold asset loading.
